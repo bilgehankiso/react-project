@@ -1,6 +1,6 @@
 # Paradise Nursery Shopping Application
 
-A modern e-commerce web application for browsing and purchasing houseplants from Paradise Nursery.
+A client-side plant catalog and shopping-cart demo for browsing houseplants from Paradise Nursery.
 
 ## Project Overview
 
@@ -23,31 +23,22 @@ Paradise Nursery Shopping Application is a fully functional shopping cart system
 - **Styling**: CSS3
 - **Package Manager**: npm
 
-## Project Structure
+## Repository Structure
 
 ```
 src/
-├── components/
-│   ├── Navbar.jsx
-│   ├── ProductCard.jsx
-│   └── ProductItem.jsx
-├── pages/
-│   ├── App.jsx
-│   ├── ProductList.jsx
-│   ├── CartItem.jsx
-│   └── AboutUs.jsx
-├── redux/
-│   ├── CartSlice.jsx
-│   └── Store.jsx
-├── App.css
-└── index.js
+├── components/Navbar.jsx
+├── features/cart/       # App, product list, cart, and about page
+├── store/                # Redux store and cart slice
+├── styles/               # Application styles
+└── index.js               # Router and React entry point
 ```
 
 ## Installation & Setup
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/react-project.git
+git clone https://github.com/bilgehankiso/react-project.git
 cd react-project
 ```
 
@@ -61,7 +52,7 @@ npm install
 npm start
 ```
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
+4. Open the local address printed by the development server in your browser.
 
 ## Usage
 
@@ -69,27 +60,18 @@ npm start
 2. **Add to Cart**: Click "Add to Cart" button on any plant to add it to your shopping cart
 3. **View Cart**: Click the cart icon in the navbar to view your shopping cart
 4. **Manage Cart**: Adjust quantities, remove items, or clear your cart
-5. **Checkout**: Click the checkout button (Coming Soon feature)
+5. **Checkout**: The button displays a “coming soon” placeholder; no checkout service is implemented.
 
 ## Available Scripts
 
 - `npm start` - Runs the app in development mode
 - `npm build` - Builds the app for production
-- `npm test` - Runs the test suite
+- `npm test` - Starts the Create React App test runner; no application test files are currently included.
 
 ## Components
 
-### Navbar
-Persistent navigation component with links to Home, Plants, and Cart, plus a cart counter.
-
-### ProductList
-Displays plants organized by category with filtering and cart operations.
-
-### CartItem
-Shopping cart page showing selected items with quantity controls and pricing.
-
-### AboutUs
-Company information and mission statement page.
+`src/index.js` defines the `/`, `/products`, `/cart`, and `/about` routes. `src/components/Navbar.jsx` provides
+navigation; `src/features/cart/` contains the route pages and product/cart UI.
 
 ## Author
 
@@ -99,6 +81,19 @@ Paradise Nursery Development Team
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## Support
+## Architecture and Integrations
 
-For support, please visit our platform or contact our support team.
+The React Router routes render local page components. Redux Toolkit stores cart items and totals in client-side
+application state. The checked-in project does not define a backend, external API, or persistent cart storage.
+
+## Roadmap and Known Limitations
+
+- Checkout is a placeholder and does not submit an order.
+- Cart state is in memory and is not persisted across reloads.
+- No TODO/FIXME markers or application test files were found.
+
+## Verification Required
+
+The README's former component tree did not match the current `src/` layout. The root `package.json` declares
+React 18.2.0, React Router 6.14.0, Redux 4.2.1, Redux Toolkit 1.9.5, and `react-scripts` 5.0.1. The project
+license is listed in [LICENSE](LICENSE).
