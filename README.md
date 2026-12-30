@@ -1,27 +1,29 @@
-# Paradise Nursery Shopping Application
+# Paradise Nursery Plant Catalog and Cart Demo
 
-A client-side plant catalog and shopping-cart demo for browsing houseplants from Paradise Nursery.
+A React course-project demo where visitors browse a fixed catalog of houseplants, add products to a cart, and
+adjust quantities. It has no order-processing backend or checkout integration.
 
 ## Project Overview
 
-Paradise Nursery Shopping Application is a fully functional shopping cart system built with React and Redux. The application allows users to browse a diverse collection of plants organized by category, view detailed product information, add items to their cart, and manage their shopping experience seamlessly.
+The app presents a fixed set of plant products in six categories. Visitors can add products to a client-side cart,
+adjust quantities, remove items, and see the cart total. Checkout is a placeholder; the app does not place orders.
 
 ## Features
 
 - **Landing Page**: Beautiful welcome screen with company branding and "Get Started" button
-- **Product Catalog**: Browse plants organized by categories (Indoor Plants, Outdoor Plants, Succulents, Flowering Plants, Medicinal Plants, Decorative Plants)
-- **Product Display**: Each plant includes thumbnail image, name, and price
-- **Shopping Cart**: Manage cart items with quantity adjustment, item removal, and total cost calculation
-- **Navigation**: Persistent navbar with Home, Plants, and Cart links
-- **Cart Counter**: Real-time cart icon showing total number of items
-- **Responsive Design**: User-friendly interface optimized for various screen sizes
+- **Product Catalog**: Browse the hard-coded Indoor Plants, Outdoor Plants, Succulents, Flowering Plants,
+  Medicinal Plants, and Decorative Plants categories.
+- **Product Cards**: See each product's image, name, and listed price.
+- **Shopping Cart**: Add products, increment or decrement quantities, remove items, clear the cart, and see
+  quantity and price totals.
+- **Navigation**: Move between the home, products, cart, and about routes; the navigation bar displays the cart
+  quantity.
 
 ## Technology Stack
 
-- **Frontend**: React.js
-- **State Management**: Redux
-- **Styling**: CSS3
-- **Package Manager**: npm
+- React `18.2.0`, React Router `6.14.0`, Redux Toolkit `1.9.5`, and React Redux `8.1.1`.
+- CSS stylesheets and Create React App scripts (`react-scripts` `5.0.1`).
+- npm; package versions are declared in `package.json`.
 
 ## Repository Structure
 
@@ -68,14 +70,10 @@ npm start
 - `npm build` - Builds the app for production
 - `npm test` - Starts the Create React App test runner; no application test files are currently included.
 
-## Components
+## Routes and Components
 
 `src/index.js` defines the `/`, `/products`, `/cart`, and `/about` routes. `src/components/Navbar.jsx` provides
 navigation; `src/features/cart/` contains the route pages and product/cart UI.
-
-## Author
-
-Paradise Nursery Development Team
 
 ## License
 
@@ -94,6 +92,6 @@ application state. The checked-in project does not define a backend, external AP
 
 ## Verification Required
 
-The README's former component tree did not match the current `src/` layout. The root `package.json` declares
-React 18.2.0, React Router 6.14.0, Redux 4.2.1, Redux Toolkit 1.9.5, and `react-scripts` 5.0.1. The project
-license is listed in [LICENSE](LICENSE).
+The original README described the project as fully functional and claimed responsive design; the source only
+implements a client-side catalog/cart demo and a placeholder checkout. Product data and image URLs are hard-coded
+in the product-list component. The project license is listed in [LICENSE](LICENSE).
